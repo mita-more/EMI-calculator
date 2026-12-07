@@ -1,0 +1,85 @@
+.loan-calculator {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(22, 34, 51, 0.08);
+  text-align: left;
+}
+
+.loan-calculator header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+  color: #142033;
+}
+
+.loan-calculator header p {
+  margin: 0.35rem 0 1.25rem;
+  color: #5d6b7c;
+  font-size: 0.95rem;
+}
+
+.loan-calculator label {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+  color: #243044;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.loan-calculator input {
+  font: inherit;
+  font-weight: 500;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #d5dee8;
+  border-radius: 10px;
+  color: #142033;
+  background: #f8fafc;
+}
+
+.loan-calculator input:focus {
+  outline: 2px solid #2a6fdb;
+  border-color: #2a6fdb;
+  background: #fff;
+}
+
+.loan-calculator .error {
+  margin: 0.5rem 0 0;
+  color: #b42318;
+  font-weight: 600;
+}
+
+.results {
+  margin: 1rem 0 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.results div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.results dt {
+  color: #5d6b7c;
+}
+
+.results dd {
+  margin: 0;
+  font-weight: 700;
+  color: #142033;
+}
+
+.results .emi {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: #eef4ff;
+}
+
+.results .emi dd {
+  font-size: 1.35rem;
+  color: #1d4fbf;
+}

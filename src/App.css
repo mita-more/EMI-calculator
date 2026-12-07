@@ -1,0 +1,16 @@
+.app {
+  box-sizing: border-box;
+  width: min(920px, 94vw);
+  margin: 2rem auto;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+@media (max-width: 760px) {
+  .app {
+    grid-template-columns: 1fr;
+    margin: 1rem auto;
+  }
+}
